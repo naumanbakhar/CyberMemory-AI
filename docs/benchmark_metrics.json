@@ -1,0 +1,66 @@
+{
+  "hybrid": {
+    "precision": 0.7368,
+    "recall": 0.9733,
+    "f1": 0.8387,
+    "pr_auc": 0.9754,
+    "roc_auc": 0.9904,
+    "confusion_matrix": [
+      [
+        548,
+        65
+      ],
+      [
+        5,
+        182
+      ]
+    ]
+  },
+  "isolation_forest": {
+    "precision": 0.7359,
+    "recall": 0.9091,
+    "f1": 0.8134,
+    "pr_auc": 0.8819,
+    "roc_auc": 0.9681,
+    "confusion_matrix": [
+      [
+        552,
+        61
+      ],
+      [
+        17,
+        170
+      ]
+    ]
+  },
+  "random_forest": {
+    "precision": 0.88,
+    "recall": 0.9412,
+    "f1": 0.9096,
+    "pr_auc": 0.9761,
+    "roc_auc": 0.9904,
+    "confusion_matrix": [
+      [
+        589,
+        24
+      ],
+      [
+        11,
+        176
+      ]
+    ]
+  },
+  "train_rows": 3200,
+  "test_rows": 800,
+  "feedback_rows": 0,
+  "dataset": "Synthetic, independent seeded holdout; not real-world validation",
+  "feature_importance": {
+    "requests": 0.10565210068993053,
+    "failed_logins": 0.3003166689931208,
+    "distinct_ips": 0.13680910423295334,
+    "bytes_out_kb": 0.13210035738284595,
+    "error_rate": 0.16079259480735855,
+    "privilege_changes": 0.14927225175780484,
+    "hour": 0.015056922135985966
+  }
+}
